@@ -13,12 +13,11 @@ class Primitive < Formula
   end
 
   bottle do
-    root_url "https://github.com/primitivedotdev/homebrew-tap/releases/download/primitive-1.75.0"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "dbb1f72f3c3456e11cdecb183f69408204aea20d5ca2d27f303c896496150390"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "3665bc053faa8ae36ff0de0fb67507562a8941cc3cd3ad9f1780d3b889c4c90a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "d20dcc5daef95416dc2b5b21bb8665b576989e3474b442a04ba5bcdff90d89c2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "1f56fa77c471b95e932b38b4b6be715429f64599be86dcc27634d2e94c9331c1"
+    root_url "https://github.com/primitivedotdev/homebrew-tap/releases/download/primitive-3.0.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "48f191c9d2261eaf3f04a7f3f514d3a39500fbc4e02ff174fad1f5958f056b3d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "162cadb847c552b74a0793f85426c310bdc8a165c0f57eb40cac425689ef8242"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "94558394bf65e8bca7c6b1ec561db1e9c54bc30cdf9d6cdfbf67df0b3a248549"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "5b4f6d8d07b6bf1bb4beae3199d1248fe7aade72d2817675b44265dcd4f5ee45"
   end
 
   depends_on "node"
