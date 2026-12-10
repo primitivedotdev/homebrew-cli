@@ -1,8 +1,8 @@
 class Primitive < Formula
   desc "Official Primitive CLI"
   homepage "https://primitive.dev"
-  url "https://registry.npmjs.org/primitive/-/primitive-1.75.0.tgz"
-  sha256 "b749326c3608d24a38f31607a6e30f1423cc480bcba4bcced14a662ad6d809b5"
+  url "https://registry.npmjs.org/primitive/-/primitive-3.0.0.tgz"
+  sha256 "d96091e56d33b3c6ab4368f1f4f4fcc77eb62661847dcf5cc88b5c1d27496294"
   license "MIT"
 
   livecheck do
